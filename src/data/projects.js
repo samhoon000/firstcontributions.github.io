@@ -1461,8 +1461,8 @@ export const projectList = [
   {
     name: "Oribi",
     imageSrc:
-      "https://raw.githubusercontent.com/samhoon000/Oribi/main/branding/oribi-logo-readme.svg",
-    projectLink: "https://github.com/samhoon000/Oribi/contribute",
+      "https://raw.githubusercontent.com/oribi-oss/Oribi/main/branding/oribi-logo-readme.svg",
+    projectLink: "https://github.com/oribi-oss/Oribi/contribute",
     description:
       "A Python library that turns pandas DataFrames into structured context about what each row represents, which columns identify records, and where aggregation can mislead.",
     tags: ["Python", "pandas", "Data Analysis"],
